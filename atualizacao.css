@@ -1,0 +1,248 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* aplica o padding sem alterar as medidas do elemento */
+    font-family: "Roboto", sans-serif;
+}
+
+div{
+    display: block;
+}
+
+.container {
+    width: 98%;
+    padding: 0 15px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.container a {
+    text-decoration: none;
+}
+
+#logotipo {
+    width: 100%;
+    font-family: 'Kanit', sans-serif;
+    font-size: 29px;
+    font-weight: 800;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+#logotipo a {
+    color: #fff;
+}
+
+
+#topo {
+    width: 100%;
+    height: 100px;
+    padding-top: 10px;
+    position: fixed;
+    z-index: 1;
+    background: #111;
+}
+
+
+ .riot { 
+     height: 1px;
+     fill: #f9f9f9;
+     position: relative;
+     margin: 0;
+     padding: 5px;
+}
+    
+ 
+
+
+ #menu {
+    width: 100%;
+    height: 50px;
+}
+
+
+.inicio{
+   padding: 2% 60px;
+}
+
+.cor{
+    -webkit-box-align: center;
+    align-items: center;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0px auto;
+}
+
+.letra{
+    
+}
+
+
+/*
+.nota{
+   -webkit-box-align: center;
+   align-items: center;
+   padding: 30px;
+   max-width: 1200px;
+   height: 200px;
+   margin: 0px auto;
+   background-color: #111;
+   padding: 10% 60px;
+}
+
+*/
+
+
+
+
+
+
+@media (min-width: 320px) {}
+
+@media (min-width: 375px) {
+    /* VIDEO */
+    #video-youtube {
+        height: 200px;
+    }
+}
+
+@media (min-width: 426px) {
+    /* SOBRE */
+    .item {
+        width: 380px;
+    }
+
+    /* VIDEO */
+    #video-youtube {
+        height: 250px;
+    }
+}
+
+@media (min-width: 576px) {
+    /* VIDEO */
+    #video-youtube {
+        height: 300px;
+    }
+}
+
+@media (min-width: 768px) {
+    /* CABEÇALHO */
+    #topo {
+        height: 70px;
+        padding-top: 0;
+    }
+
+    #menumobile {
+        display: none;
+    }
+
+    #navegacao {
+        display: flex;
+        justify-content: end; /* alinhamento horizontal */
+        align-items: center; /* alinhamento vertical */
+        height: 70px;
+    }
+
+    #navegacao li {
+        margin-left: 25px;
+        text-transform: uppercase;
+    }
+
+    .linkmenu:link, .linkmenu:visited {
+        color: #fff;
+        font-weight: 600;
+        font-size: 14px;
+    }
+
+    .linkmenu:hover, .linkmenu:active {
+        color: #0BC4E2;
+    }
+
+    #logotipo {
+        width: 30%;
+        text-align: left;
+        line-height: 70px;
+    }
+
+    #menu {
+        width: 70%;
+        height: 70px;
+    }
+
+    /* BANNER */
+    #banner {
+        text-align: left;
+    }
+
+    #textobanner {
+        width: 60%;
+    }
+
+    #imagembanner {
+        width: 40%;
+        text-align: right;
+    }
+
+    .botoes {
+        margin-left: 0;
+    }
+
+    #banner .container {
+        align-items: center;
+    }
+
+    /* SOBRE */
+    .item {
+        width: 33.3%;
+        padding: 3%;
+    }
+
+    /* VIDEO */
+    #video-youtube {
+        height: 400px;
+    }
+
+    /* SERVIÇOS */
+    .servico {
+        width: 48%;
+    }
+    #servicos .itens {
+        justify-content: space-between;
+    }
+
+    /* EQUIPE */
+    .equipe {
+        width: 33.3%;
+    }
+}
+
+@media (min-width: 992px) {
+    /* BANNER */
+    #imagembanner {
+        text-align: center;
+    }
+
+    /* VIDEO */
+    #video-youtube {
+        height: 500px;
+    }
+
+    /* SERVIÇOS */
+    .servico {
+        width: 32%;
+    }
+
+    /* EQUIPE */
+    .foto {
+        width: 250px;
+        height: 250px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .container {
+        width: 1200px;
+    }
+}
